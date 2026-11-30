@@ -19,7 +19,7 @@
 
 ## 体验与运行
 
-- **网页演示** · [GitHub Pages](https://liuyilin180-netizen.github.io/ai-event-design-inspiration/) 部署后可直接打开。首次可跟随或跳过引导，再自行操作；搜索和生成使用内置示例，无需 API 密钥。也可以下载 [演示 HTML](./index.html)，用 Chrome 或 Edge 打开。
+- [打开在线演示](https://liuyilin180-netizen.github.io/ai-event-design-inspiration/) · 首次可跟随或跳过引导，再自行操作；搜索和生成使用内置示例，无需 API 密钥。也可以下载 [演示 HTML](./index.html)，用 Chrome 或 Edge 打开。
 - **本地完整版** · [下载 ZIP](./ai-event-design-inspiration-full.zip)，在 Windows 安装 Node.js 24.5 或以上的 24.x 版本，解压并双击 `start.cmd`。按提示配置自己的 SerpApi、DeepSeek 和 Cloudflare Workers AI 凭据，即可使用对应的真实搜图、分析和生成功能。压缩包附有启动说明、前后端源码与运行流程图。
 
 任务、图片集和画板记录保存在当前浏览器中。概念图用于预览与沟通，便于团队确认方向后再进入细化设计。
